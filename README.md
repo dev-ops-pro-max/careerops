@@ -1,3 +1,17 @@
+<!-- fork-note:start -->
+> ### About this copy
+>
+> **Personalized fork of [career-ops](https://github.com/career-ops-hq/career-ops) (MIT), used as a local job-search setup on Windows.**
+>
+> The candidate layer — `cv.md`, `config/profile.yml`, `portals.yml`, `modes/_profile.md`, `data/applications.md`, `reports/`, `jds/`, `local/`, `.env` — lives in this working copy but is **gitignored**. This repository therefore contains the tooling only: no CV, contact details, tracker rows, evaluation reports or job descriptions.
+>
+> Differences from upstream, in this fork:
+>
+> - The six `.{cli}/skills/career-ops/SKILL.md` entrypoints are committed as real files rather than symlinks. Git for Windows with `core.symlinks=false` checks them out as one-line text pointers, and every CLI router then fails to load.
+>
+> Remotes: `origin` is upstream `career-ops-hq/career-ops`, so `update-system.mjs` and `git pull origin main` keep working; `mine` is this repository. Upstream docs below apply as-is — read them as the tool's documentation, not as a description of this setup.
+<!-- fork-note:end -->
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="career-ops" width="250" height="56"></picture></p>
 
 <p align="center">The open-source AI job search agent.</p>
